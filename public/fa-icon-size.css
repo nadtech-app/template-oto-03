@@ -1,0 +1,35 @@
+/* Generated: carries theme svg sizing/colour over to Font Awesome <i> icons. */
+.blog-aside .list>li i[class*="fa-"]{font-size:16px;line-height:1}
+.article-details .swiper-button-next i[class*="fa-"],.article-details .swiper-button-prev i[class*="fa-"]{font-size:14px;line-height:1}
+.article-main .time-post i[class*="fa-"]{font-size:15px;line-height:1}
+.article-share .share a i[class*="fa-"]{font-size:15px;color:#fff;line-height:1}
+.section_search .keywords .view i[class*="fa-"]{font-size:10px;line-height:1}
+.popup-mrweb .icon i[class*="fa-"]{color:var(--sub-color);line-height:1}
+.popup-mrweb .content .close-popup-mrweb i[class*="fa-"]{font-size:15px;line-height:1}
+.popup-mrweb .content ul li i[class*="fa-"]{font-size:10px;line-height:1}
+.cart-sidebar .cart_heading .cart_btn-close i[class*="fa-"]{font-size:15px;line-height:1}
+.CartHeaderContainer .cart--empty-message i[class*="fa-"],.cartPopupContainer .cart--empty-message i[class*="fa-"],.CartMobileContainer .cart--empty-message i[class*="fa-"]{font-size:80px;line-height:1}
+#popup-cart-desktop .header-popcart .cart_btn-close i[class*="fa-"]{font-size:15px;line-height:1}
+.popup-cart-mobile .header-popcart .top-cart-header span i[class*="fa-"]{font-size:20px;line-height:1}
+.breadcrumb li i[class*="fa-"]{font-size:8px;color:var(--text-color);line-height:1}
+.pagenav .pagination li i[class*="fa-"]{font-size:8px;line-height:1}
+.nav_pagi .pagination .page-link i[class*="fa-"]{font-size:14px;line-height:1}
+.gallery-top .swiper-button-next i[class*="fa-"],.gallery-top .swiper-button-prev i[class*="fa-"]{font-size:14px;line-height:1}
+.gallery-thumbs .swiper-button-next i[class*="fa-"],.gallery-thumbs .swiper-button-prev i[class*="fa-"]{font-size:14px;line-height:1}
+.layout-product .product-top .right ul .icon i[class*="fa-"]{font-size:15px;line-height:1}
+.layout-product .product-top .right .share a i[class*="fa-"]{font-size:15px;color:#fff;line-height:1}
+.layout-product .price-box .price-tag i[class*="fa-"]{font-size:18px;line-height:1}
+.product-detail-right .product-policy .policy-icon i[class*="fa-"]{font-size:22px;color:#1a73e8;line-height:1}
+.productRelate .swiper-button-next i[class*="fa-"],.productRelate .swiper-button-prev i[class*="fa-"]{font-size:14px;line-height:1}
+.popup-main .popup-close i[class*="fa-"]{font-size:18px;line-height:1}
+#popupNearest .title i[class*="fa-"]{font-size:15px;line-height:1}
+.layout-contact .contact .item i[class*="fa-"]{font-size:20px;line-height:1}
+i[class*="fa-"]{font-size:20px;line-height:1}
+.topbar i[class*="fa-"]{font-size:24px;line-height:1}
+.product-item .product-thumbnail .has360 i[class*="fa-"]{font-size:24px;line-height:1}
+.backtop i[class*="fa-"]{color:#fff;line-height:1}
+.productRelate-ex .swiper-button-next i[class*="fa-"],.productRelate-ex .swiper-button-prev i[class*="fa-"]{font-size:14px;line-height:1}
+.footer .info-icon i[class*="fa-"]{font-size:16px;line-height:1}
+.footer .social a i[class*="fa-"]{font-size:40px;line-height:1}
+@media (min-width: 768px){.addThis_listing .addThis_item a i[class*="fa-"]{font-size:44px;line-height:1}}
+@media (max-width: 767px){.addThis_listing .addThis_item a i[class*="fa-"]{font-size:44px;line-height:1}}
