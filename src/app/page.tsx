@@ -1,2 +1,5 @@
-import { RoutePage } from "@/lib/route-view";
-export default function HomePage() { return <RoutePage path="/" />; }
+import { pages, RouteView } from "@/components/sites/oh-car/Site";
+
+export default function HomePage() {
+  return <RouteView route={pages["/"]} />;
+}

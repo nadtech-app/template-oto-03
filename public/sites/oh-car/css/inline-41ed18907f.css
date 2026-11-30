@@ -1,0 +1,124 @@
+
+	.product-item .swatch-element.color span.den {
+		background-color: #000000;
+	}
+	.product-item .swatch-element.color.active + span.den:before {
+		border-color: #000000
+	}
+	.product-item .swatch-element.color span.trang {
+		background-color: #ffffff;
+	}
+	.product-item .swatch-element.color.active + span.trang:before {
+		border-color: #ffffff
+	}
+	.product-item .swatch-element.color span.hong {
+		background-color: #eb8a8a;
+	}
+	.product-item .swatch-element.color.active + span.hong:before {
+		border-color: #eb8a8a
+	}
+	.product-item .swatch-element.color span.be {
+		background-color: #fcca83;
+	}
+	.product-item .swatch-element.color.active + span.be:before {
+		border-color: #fcca83
+	}
+	.product-item .swatch-element.color span.nau {
+		background-color: #b66606;
+	}
+	.product-item .swatch-element.color.active + span.nau:before {
+		border-color: #b66606
+	}
+	.product-item .swatch-element.color span.cam {
+		background-color: #eb6d00;
+	}
+	.product-item .swatch-element.color.active + span.cam:before {
+		border-color: #eb6d00
+	}
+	.product-item .swatch-element.color span.tim {
+		background-color: #ba07d0;
+	}
+	.product-item .swatch-element.color.active + span.tim:before {
+		border-color: #ba07d0
+	}
+	.product-item .swatch-element.color span.xanh-la {
+		background-color: #147b65;
+	}
+	.product-item .swatch-element.color.active + span.xanh-la:before {
+		border-color: #147b65
+	}
+	.product-item .swatch-element.color span.xanh-da-troi {
+		background-color: #61bce8;
+	}
+	.product-item .swatch-element.color.active + span.xanh-da-troi:before {
+		border-color: #61bce8
+	}
+	.product-item .swatch-element.color span.vang {
+		background-color: #d8d60e;
+	}
+	.product-item .swatch-element.color.active + span.vang:before {
+		border-color: #d8d60e
+	}
+	.product-item .swatch-element.color span.do {
+		background-color: #ff0000;
+	}
+	.product-item .swatch-element.color.active + span.do:before {
+		border-color: #ff0000
+	}
+	.product-item .swatch-element.color span.tim-than {
+		background-color: #191ea2;
+	}
+	.product-item .swatch-element.color.active + span.tim-than:before {
+		border-color: #191ea2
+	}
+	.product-item .swatch-element.color span.xam {
+		background-color: #b8b8b8;
+	}
+	.product-item .swatch-element.color.active + span.xam:before {
+		border-color: #b8b8b8
+	}
+	.product-item .swatch-element.color span.navi {
+		background-color: #334da3;
+	}
+	.product-item .swatch-element.color.active + span.navi:before {
+		border-color: #334da3
+	}
+	.product-item .swatch-element.color span.xanh-than {
+		background-color: #2f3857;
+	}
+	.product-item .swatch-element.color.active + span.xanh-than:before {
+		border-color: #2f3857
+	}
+	.product-item .swatch-element.color span.xanh-co-vit {
+		background-color: #126582;
+	}
+	.product-item .swatch-element.color.active + span.xanh-co-vit:before {
+		border-color: #126582
+	}
+	.product-item .swatch-element.color span.kem {
+		background-color: #e7ebee;
+	}
+	.product-item .swatch-element.color.active + span.kem:before {
+		border-color: #e7ebee
+	}
+	.product-item .swatch-element.color span.xanh-duong {
+		background-color: #c9dce1;
+	}
+	.product-item .swatch-element.color.active + span.xanh-duong:before {
+		border-color: #c9dce1
+	}
+	.product-item .swatch-element.color span.xanh {
+		background-color: #88b7ff;
+	}
+	.product-item .swatch-element.color.active + span.xanh:before {
+		border-color: #88b7ff
+	}
+	.product-item .swatch-element.color span.ghi {
+		background-color: #e5e5e5;
+	}
+	.product-item .swatch-element.color.active + span.ghi:before {
+		border-color: #e5e5e5
+	}
+	.product-item .swatch-element.color.active + span.trang:before {
+		border-color: #9d9d9d
+	}
